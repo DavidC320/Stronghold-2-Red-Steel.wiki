@@ -1,2 +1,2 @@
-Welcome to the Stronghold-2-Red-Steel wiki!
-I don't know how this works
+Welcome to the Stronghold 2 Red Steel wiki!
+This is a turn-based RPG in a desert planet
